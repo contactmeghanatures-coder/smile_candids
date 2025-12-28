@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= title || 'Photography' %></title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header><h1>My Photography</h1><nav><a href="/">Home</a> | <a href="/gallery">Gallery</a> | <a href="/contact">Contact</a></nav></header>
+  <main><%- body %></main>
+  <footer>© <%= new Date().getFullYear() %> My Photography</footer>
+</body>
+</html>
